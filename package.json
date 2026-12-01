@@ -1,0 +1,13 @@
+{
+  "name": "multiscreenshare",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "icons": "node scripts/make-icons.mjs",
+    "test": "node --test test/",
+    "package": "cd extension && rm -f ../multiscreenshare.zip && zip -qr ../multiscreenshare.zip ."
+  },
+  "devDependencies": {
+    "puppeteer": "24.10.0"
+  }
+}
